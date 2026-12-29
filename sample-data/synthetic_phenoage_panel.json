@@ -1,0 +1,17 @@
+{
+  "label": "Synthetic Demo Panel — Fictional Adult (Age 40)",
+  "is_synthetic": true,
+  "disclaimer": "Entirely fictional synthetic values for testing and demonstration only. Not real patient data.",
+  "chronological_age_years": 40,
+  "biomarkers": {
+    "albumin": { "value": 45.0, "unit": "g/L" },
+    "creatinine": { "value": 76.0, "unit": "umol/L" },
+    "glucose": { "value": 4.9, "unit": "mmol/L" },
+    "crp": { "value": 0.08, "unit": "mg/dL" },
+    "lymphocyte_percent": { "value": 32.0, "unit": "%" },
+    "mcv": { "value": 88.0, "unit": "fL" },
+    "rdw": { "value": 12.6, "unit": "%" },
+    "alp": { "value": 64.0, "unit": "U/L" },
+    "wbc": { "value": 5.8, "unit": "1000 cells/uL" }
+  }
+}

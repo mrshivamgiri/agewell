@@ -1,0 +1,16 @@
+# Phase 1-3 Dependencies
+fastapi>=0.115.0,<1.0.0
+uvicorn[standard]>=0.30.0,<1.0.0
+pydantic>=2.8.0,<3.0.0
+pydantic-settings>=2.4.0,<3.0.0
+python-dotenv>=1.0.1,<2.0.0
+pymupdf>=1.24.0,<2.0.0
+python-multipart>=0.0.9,<1.0.0
+
+# Testing
+pytest>=8.2.0,<9.0.0
+httpx>=0.27.0,<1.0.0
+
+# Planned for later phases (uncomment as each phase starts):
+# Phase 4: numpy, scipy, pandas (if needed)
+# Phase 5: google-genai (or httpx direct)

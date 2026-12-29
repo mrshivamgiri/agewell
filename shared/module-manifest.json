@@ -1,0 +1,15 @@
+{
+  "name": "agewell-shared-contracts",
+  "version": "0.1.0",
+  "description": "Shared biomarker definitions and API constants (populated as modules launch in Phase 2+).",
+  "modules": [
+    { "id": "overview", "phase": 1, "status": "ready" },
+    { "id": "biological_age", "phase": 2, "status": "ready" },
+    { "id": "lab_reports", "phase": 3, "status": "ready" },
+    { "id": "fitness", "phase": 4, "status": "ready" },
+    { "id": "lifestyle", "phase": 4, "status": "ready" },
+    { "id": "social", "phase": 5, "status": "ready" },
+    { "id": "ai_coach", "phase": 5, "status": "ready" },
+    { "id": "privacy", "phase": 3, "status": "ready" }
+  ]
+}
